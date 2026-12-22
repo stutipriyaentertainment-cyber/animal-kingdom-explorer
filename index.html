@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WildWorld — Animal Facts for Kids &amp; Public Visitor Guide</title>
+  <meta name="description" content="Explore the Animal Kingdom (Animalia) with real wildlife photography, interactive species charts, ancient fossils, a fun kids quiz, and Google Maps guides to real places where you can visit animals." />
+
+  <!-- Editorial & Friendly Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== Navigation ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="WildWorld Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19c4 0 7-3 7-7 0-5-5-9-7-9s-7 4-7 9c0 4 3 7 7 7z"/>
+            <path d="M8.5 14.5c1 1.5 2.5 2 3.5 2s2.5-.5 3.5-2"/>
+            <circle cx="9.5" cy="10.5" r="1"/>
+            <circle cx="14.5" cy="10.5" r="1"/>
+          </svg>
+        </span>
+        WildWorld
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#quick-facts">Quick Facts</a></li>
+          <li><a href="#groups">Animal Groups</a></li>
+          <li><a href="#species-data">Species Data</a></li>
+          <li><a href="#lifestyles">Lifestyles</a></li>
+          <li><a href="#fossils">Fossils</a></li>
+          <li><a href="#gallery">Photos</a></li>
+          <li><a href="#visit-maps" class="nav-cta">Visit on Maps</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== Hero ==================== -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="images/african_elephant.jpg" alt="African bush elephant in the wild" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="taxonomy-badges">
+        <span class="tax-badge"><strong>Domain:</strong> Eukaryota</span>
+        <span class="tax-badge"><strong>Kingdom:</strong> Animalia</span>
+        <span class="tax-badge"><strong>Study:</strong> Zoology</span>
+        <span class="tax-badge"><strong>Public Guide:</strong> Family &amp; Kids Friendly</span>
+      </div>
+
+      <h1>Discover the Amazing <span>Animal Kingdom</span></h1>
+      <p class="hero-subtitle">
+        From microscopic roundworms to the 110-foot blue whale — explore real wildlife photography, interactive science facts, ancient fossils, and live Google Maps guides to places you can visit around the world.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#groups" class="btn btn-primary">Explore Animal Groups &darr;</a>
+        <a href="#visit-maps" class="btn btn-amber">Visit on Google Maps</a>
+        <a href="#quiz" class="btn btn-glass">Play Kids Quiz</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>1.52M+</strong>
+          <span>Described species (as of 2013)</span>
+        </div>
+        <div class="stat-item">
+          <strong>~7.77M</strong>
+          <span>Estimated total animal species</span>
+        </div>
+        <div class="stat-item">
+          <strong>600M+</strong>
+          <span>Years since earliest fossils</span>
+        </div>
+        <div class="stat-item">
+          <strong>1.05M</strong>
+          <span>Described insect species alone</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Quick Facts ==================== -->
+  <section class="section" id="quick-facts">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Quick Facts for Kids &amp; Visitors</span>
+        <h2>What Makes an Animal an Animal?</h2>
+        <p>Animals are living things made of many cells. Unlike plants, they don't use sunlight to make their own food — instead, they move, breathe, and get energy from other living things.</p>
+      </div>
+
+      <div class="facts-grid">
+        <article class="fact-card">
+          <div class="fact-icon green">&#129516;</div>
+          <h3>Made of Many Cells</h3>
+          <p>Every animal is multicellular with special <strong>cell membranes</strong> that are different from plants and fungi. Their early embryo forms a hollow ball called a <em>blastula</em>.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon ocean">&#129729;</div>
+          <h3>Breathing &amp; Metabolism</h3>
+          <p>Animals breathe in <strong>oxygen</strong> and breathe out <strong>carbon dioxide</strong>. This is part of their <em>metabolism</em> — all the chemical reactions that keep them alive.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-icon amber">&#128269;</div>
+          <h3>Zoology &amp; Ethology</h3>
+          <p>The study of animals is called <strong>zoology</strong>. Curious about why animals behave the way they do? Scientists call that <strong>ethology</strong>!</p>
+        </article>
+      </div>
+
+      <div class="compare-panel">
+        <div class="compare-col">
+          <h4>&#128024; Animals (Kingdom Animalia)</h4>
+          <ul>
+            <li>Get energy by <strong>eating other living things</strong> (some are parasites living on or in a host).</li>
+            <li>Most animals can <strong>move around on their own</strong>.</li>
+            <li>Breathe in oxygen and breathe out carbon dioxide.</li>
+            <li>Special cell membranes without rigid plant cell walls.</li>
+            <li>In science, <strong>humans are considered animals</strong> too!</li>
+          </ul>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-col">
+          <h4>&#127793; Plants (Kingdom Plantae)</h4>
+          <ul>
+            <li>Also made of many cells, just like animals.</li>
+            <li>Use <strong>sunlight, water, and basic chemicals</strong> to make their own food.</li>
+            <li>Do not walk, swim, or fly around to hunt for food.</li>
+            <li>Have different cell structures and rigid cell walls.</li>
+            <li>Provide food for herbivores and omnivores worldwide.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Vertebrates vs Invertebrates ==================== -->
+  <section class="section section-alt" id="groups">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Biological Classification</span>
+        <h2>How Scientists Group Animals</h2>
+        <p>Biologists group animals based on what they have in common. The two biggest groups are <strong>Vertebrates</strong> (animals with a backbone) and <strong>Invertebrates</strong> (animals without a backbone).</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter animals by group">
+        <button class="filter-btn active" data-filter="all">All Animals (10)</button>
+        <button class="filter-btn" data-filter="vertebrate">Vertebrates &mdash; Backbone (6)</button>
+        <button class="filter-btn" data-filter="invertebrate">Invertebrates &mdash; No Backbone (4)</button>
+        <button class="filter-btn" data-filter="mammal">Mammals</button>
+        <button class="filter-btn" data-filter="insect">Insects</button>
+      </div>
+
+      <div class="animal-grid">
+        <!-- Vertebrates -->
+        <article class="animal-card" data-group="vertebrate" data-subtype="mammal">
+          <div class="animal-media">
+            <img src="images/blue_whale.jpg" alt="Blue whale swimming in the ocean" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Carnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Blue Whale</h3>
+            <div class="animal-sci">Balaenoptera musculus &bull; Mammal</div>
+            <p>The largest animal ever known to live on Earth! It can grow up to <strong>110 feet long</strong> (longer than 3 school buses) and weigh as much as <strong>190 tons</strong>.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127754; Open Ocean</span>
+              <button class="visit-jump" data-dest="monterey">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="vertebrate" data-subtype="mammal">
+          <div class="animal-media">
+            <img src="images/african_elephant.jpg" alt="African bush elephant" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Herbivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>African Bush Elephant</h3>
+            <div class="animal-sci">Loxodonta africana &bull; Mammal</div>
+            <p>The largest land animal on Earth, weighing up to <strong>12.25 tons</strong>. Roams the savannahs of Africa in close-knit family herds.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127806; Savannah</span>
+              <button class="visit-jump" data-dest="serengeti">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="vertebrate" data-subtype="mammal">
+          <div class="animal-media">
+            <img src="images/gombe_chimps.jpg" alt="Young chimpanzees in Gombe Stream National Park" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Omnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Gombe Chimpanzee</h3>
+            <div class="animal-sci">Pan troglodytes &bull; Mammal</div>
+            <p>In <strong>Gombe Stream National Park</strong>, male chimpanzees stay with their family group, while females often move to join other groups.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127795; Forest</span>
+              <button class="visit-jump" data-dest="gombe">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="vertebrate" data-subtype="mammal">
+          <div class="animal-media">
+            <img src="images/lion_savannah.jpg" alt="Lion resting on the savannah" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Carnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>African Lion</h3>
+            <div class="animal-sci">Panthera leo &bull; Mammal</div>
+            <p>Powerful carnivores adapted for life on the open plains. Unlike herbivores, lions hunt and eat other animals for energy.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127806; Savannah</span>
+              <button class="visit-jump" data-dest="serengeti">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="vertebrate" data-subtype="mammal">
+          <div class="animal-media">
+            <img src="images/dolphin.jpg" alt="Bottlenose dolphin swimming" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Carnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Bottlenose Dolphin</h3>
+            <div class="animal-sci">Tursiops truncatus &bull; Mammal</div>
+            <p>An intelligent ocean mammal adapted to hunt fish in the sea — living a very different life from mammals on the savannah.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127754; Ocean</span>
+              <button class="visit-jump" data-dest="monterey">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="vertebrate" data-subtype="amphibian">
+          <div class="animal-media">
+            <img src="images/tree_frog.jpg" alt="Red-eyed tree frog" loading="lazy" />
+            <span class="group-pill vertebrate">Vertebrate</span>
+            <span class="diet-pill">Carnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Red-Eyed Tree Frog</h3>
+            <div class="animal-sci">Agalychnis callidryas &bull; Amphibian</div>
+            <p>A vibrant amphibian that lives in tropical habitats, using bright colors and sticky toe pads adapted for climbing leaves.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127796; Rainforest</span>
+              <button class="visit-jump" data-dest="sandiego">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Invertebrates -->
+        <article class="animal-card" data-group="invertebrate" data-subtype="insect">
+          <div class="animal-media">
+            <img src="images/dragonfly.jpg" alt="Yellow-winged darter dragonfly" loading="lazy" />
+            <span class="group-pill invertebrate">Invertebrate</span>
+            <span class="diet-pill">Carnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Yellow-Winged Darter</h3>
+            <div class="animal-sci">Sympetrum flaveolum &bull; Insect</div>
+            <p>Featured in our guide! Like other arthropods, dragonflies have segmented bodies and shed their old skin (<em>ecdysis</em>) as they grow.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127793; Wetlands</span>
+              <button class="visit-jump" data-dest="smithsonian">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="invertebrate" data-subtype="insect">
+          <div class="animal-media">
+            <img src="images/butterfly.jpg" alt="Monarch butterfly on flower" loading="lazy" />
+            <span class="group-pill invertebrate">Invertebrate</span>
+            <span class="diet-pill">Herbivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Monarch Butterfly</h3>
+            <div class="animal-sci">Danaus plexippus &bull; Insect</div>
+            <p>Part of the most numerous animal group on Earth — insects have roughly <strong>1.05 million</strong> described species!</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127804; Meadows</span>
+              <button class="visit-jump" data-dest="sandiego">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="invertebrate" data-subtype="crustacean">
+          <div class="animal-media">
+            <img src="images/crab.jpg" alt="Green shore crab" loading="lazy" />
+            <span class="group-pill invertebrate">Invertebrate</span>
+            <span class="diet-pill">Omnivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Shore Crab</h3>
+            <div class="animal-sci">Carcinus maenas &bull; Crustacean</div>
+            <p>Crustaceans like crabs and lobsters are arthropods without a backbone, protected by hard shells in seas and coastal pools.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#129408; Coastal Sea</span>
+              <button class="visit-jump" data-dest="monterey">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="animal-card" data-group="invertebrate" data-subtype="mollusc">
+          <div class="animal-media">
+            <img src="images/snail.jpg" alt="Roman snail" loading="lazy" />
+            <span class="group-pill invertebrate">Invertebrate</span>
+            <span class="diet-pill">Herbivore</span>
+          </div>
+          <div class="animal-body">
+            <h3>Roman Snail</h3>
+            <div class="animal-sci">Helix pomatia &bull; Mollusc</div>
+            <p>Molluscs include snails, clams, and squid — with over <strong>85,000 described species</strong> living on land, in freshwater, and in the sea.</p>
+            <div class="animal-footer">
+              <span class="habitat-tag">&#127807; Gardens</span>
+              <button class="visit-jump" data-dest="smithsonian">Visit on Maps &rarr;</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Species Data Chart & Table ==================== -->
+  <section class="section" id="species-data">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">How Many Kinds of Animals Are There?</span>
+        <h2>Described Species Across Major Phyla</h2>
+        <p>These numbers represent species scientists have already found and named (as of 2013). Scientists estimate there may be around <strong>7.77 million</strong> animal species in total!</p>
+      </div>
+
+      <div class="data-layout">
+        <div class="chart-card">
+          <div class="chart-head">
+            <h3>Visual Species Comparison</h3>
+            <div class="scale-toggle" role="group" aria-label="Chart scale toggle">
+              <button class="scale-btn active" data-scale="log">Readable Scale (Log)</button>
+              <button class="scale-btn" data-scale="linear">Exact Ratio (Linear)</button>
+            </div>
+          </div>
+          <div id="phylumChart"></div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-toolbar">
+            <strong style="font-family: var(--font-display); font-size: 1.2rem;">Complete Phylum Table</strong>
+            <input type="search" id="phylumSearch" class="search-input" placeholder="Search phylum or habitat..." aria-label="Search phylum table" />
+          </div>
+          <div class="table-scroll">
+            <table class="species-table">
+              <thead>
+                <tr>
+                  <th>Phylum</th>
+                  <th>Species</th>
+                  <th>Land</th>
+                  <th>Sea</th>
+                  <th>Freshwater</th>
+                  <th>Free-Living</th>
+                  <th>Parasitic</th>
+                </tr>
+              </thead>
+              <tbody id="speciesTableBody"></tbody>
+            </table>
+          </div>
+          <div class="table-summary">
+            <span>Total number of described species (as of 2013): <strong>1,525,728</strong></span>
+            <span>Scientists estimate up to <strong>7.77 million</strong> total species on Earth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Lifestyles & Scale Comparison ==================== -->
+  <section class="section section-alt" id="lifestyles">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Animal Lifestyles &amp; Sizes</span>
+        <h2>How Animals Eat, Live &amp; Measure Up</h2>
+        <p>Getting food from other living things is called <strong>heterotrophic nutrition</strong>. Over long periods, animals adapt to their habitats through <strong>evolution</strong>.</p>
+      </div>
+
+      <div class="diet-grid">
+        <div class="diet-card">
+          <div class="diet-emoji">&#127807;</div>
+          <h3>Herbivores</h3>
+          <p>Eat only plants — like African bush elephants, snails, and monarch butterflies.</p>
+        </div>
+        <div class="diet-card">
+          <div class="diet-emoji">&#129409;</div>
+          <h3>Carnivores</h3>
+          <p>Eat only meat — like lions, blue whales, dolphins, dragonflies, and frogs.</p>
+        </div>
+        <div class="diet-card">
+          <div class="diet-emoji">&#127822;</div>
+          <h3>Omnivores</h3>
+          <p>Eat both plants and meat — like chimpanzees, crabs, and most humans.</p>
+        </div>
+        <div class="diet-card">
+          <div class="diet-emoji">&#129440;</div>
+          <h3>Parasites</h3>
+          <p>Live on or inside another living thing and get their food from it.</p>
+        </div>
+      </div>
+
+      <div class="scale-card">
+        <h3>Incredible Animal Size Scale</h3>
+        <p>From specks smaller than dust to giants longer than three school buses lined up end to end!</p>
+        <div class="scale-stage">
+          <div class="scale-item">
+            <div class="scale-visual">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="24" stroke="#8ce9c7" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="32" cy="32" r="3.5" fill="#8ce9c7"/>
+              </svg>
+            </div>
+            <strong>0.00033 inches</strong>
+            <span>Smallest microscopic parasite (tinier than dust)</span>
+          </div>
+          <div class="scale-item">
+            <div class="scale-visual">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#f6f4ee" stroke-width="3" stroke-linecap="round">
+                <circle cx="32" cy="14" r="6"/>
+                <path d="M32 20v20M22 27h20M32 40l-8 16M32 40l8 16"/>
+              </svg>
+            </div>
+            <strong>~5.5 – 6 feet</strong>
+            <span>Human (a primate mammal in Kingdom Animalia)</span>
+          </div>
+          <div class="scale-item">
+            <div class="scale-visual">
+              <svg width="86" height="64" viewBox="0 0 86 64" fill="#d97724">
+                <path d="M18 48V30c0-10 8-16 20-16h18c10 0 18 7 18 16v18h-8V38H56v10h-8V38H34v10h-8V34c-4 2-6 5-6 10v4h-2z"/>
+                <circle cx="62" cy="24" r="2" fill="#102b2a"/>
+              </svg>
+            </div>
+            <strong>Up to 12.25 tons</strong>
+            <span>African bush elephant (biggest land animal)</span>
+          </div>
+          <div class="scale-item">
+            <div class="scale-visual">
+              <svg width="110" height="64" viewBox="0 0 110 64" fill="#59c3e8">
+                <path d="M12 34c10-12 30-18 52-14 14 2 26 8 34 14l8-8v18l-8-8c-8 7-22 12-40 12-22 0-38-5-46-14z"/>
+                <circle cx="28" cy="31" r="2" fill="#102b2a"/>
+              </svg>
+            </div>
+            <strong>110 ft / 190 tons</strong>
+            <span>Blue whale (longer than 3 school buses!)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Fossils & Timeline ==================== -->
+  <section class="section section-dark" id="fossils">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Palaeontology &amp; Deep Time</span>
+        <h2>Ancient Animals from 600 Million Years Ago</h2>
+        <p>Animals have been constantly evolving for over 600 million years. The study of ancient life and fossils is called <strong>palaeontology</strong>.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <article class="fossil-card">
+          <div class="fossil-img">
+            <img src="images/dickinsonia.jpg" alt="Dickinsonia costata fossil from the Ediacaran period" loading="lazy" />
+          </div>
+          <div class="fossil-body">
+            <span class="era-tag">635 – 542 Million Years Ago &bull; Ediacaran</span>
+            <h3>Dickinsonia costata</h3>
+            <p>One of the earliest known animal species from the Ediacaran biota — living in ancient seas long before dinosaurs walked the Earth.</p>
+          </div>
+        </article>
+
+        <article class="fossil-card">
+          <div class="fossil-img">
+            <img src="images/anomalocaris.jpg" alt="Anomalocaris canadensis fossil from the Burgess Shale" loading="lazy" />
+          </div>
+          <div class="fossil-body">
+            <span class="era-tag">539 Million Years Ago &bull; Cambrian Explosion</span>
+            <h3>Anomalocaris canadensis</h3>
+            <p>A famous early sea predator from the Cambrian explosion. Its fossils are found in the <strong>Burgess Shale</strong> in Canada — which you can explore on our map below!</p>
+          </div>
+        </article>
+
+        <article class="fossil-card">
+          <div class="fossil-img">
+            <img src="images/dragonfly.jpg" alt="Yellow-winged darter dragonfly showing segmented arthropod body" loading="lazy" />
+          </div>
+          <div class="fossil-body">
+            <span class="era-tag">Early 1800s – Today &bull; Modern Zoology</span>
+            <h3>Science &amp; Medicine</h3>
+            <p>Naturalists like <strong>Jean-Baptiste de Lamarck</strong> helped classify invertebrates. Today, animals like fruit flies help scientists understand genetics, vaccines, and medicines.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Google Maps Public Visitor Explorer ==================== -->
+  <section class="section" id="visit-maps">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Public Visitor Guide &bull; Google Maps</span>
+        <h2>Where to Visit &amp; See Real Animals</h2>
+        <p>Planning a family trip or classroom visit? Pick a destination below to explore it live on <strong>Google Maps</strong>, switch between Map &amp; Satellite views, browse <strong>Google Maps visitor photos</strong>, and get directions.</p>
+      </div>
+
+      <div class="maps-layout">
+        <div class="dest-list" role="tablist" aria-label="Wildlife destinations">
+          <button class="dest-btn active" data-dest="gombe">
+            <strong>Gombe Stream National Park</strong>
+            <span>&#127481;&#127487; Tanzania &bull; Wild Chimpanzees</span>
+          </button>
+          <button class="dest-btn" data-dest="serengeti">
+            <strong>Serengeti National Park</strong>
+            <span>&#127481;&#127487; Tanzania &bull; Elephants &amp; Lions</span>
+          </button>
+          <button class="dest-btn" data-dest="monterey">
+            <strong>Monterey Bay Aquarium</strong>
+            <span>&#127482;&#127480; California &bull; Ocean Life &amp; Whales</span>
+          </button>
+          <button class="dest-btn" data-dest="sandiego">
+            <strong>San Diego Zoo</strong>
+            <span>&#127482;&#127480; California &bull; 12,000+ Animals</span>
+          </button>
+          <button class="dest-btn" data-dest="burgess">
+            <strong>Burgess Shale (Yoho Park)</strong>
+            <span>&#127464;&#127462; Canada &bull; Cambrian Fossils</span>
+          </button>
+          <button class="dest-btn" data-dest="smithsonian">
+            <strong>Smithsonian Natural History</strong>
+            <span>&#127482;&#127480; Washington, D.C. &bull; Free Museum</span>
+          </button>
+        </div>
+
+        <div class="map-panel">
+          <div class="map-toolbar">
+            <h3 id="mapTitle">Gombe Stream National Park — Kigoma Region, Tanzania</h3>
+            <div class="map-view-btns" role="group" aria-label="Map layer">
+              <button class="map-view-btn active" data-type="h">Satellite</button>
+              <button class="map-view-btn" data-type="m">Map View</button>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              id="googleMapFrame"
+              title="Interactive Google Maps location of wildlife destination"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Gombe+Stream+National+Park+Tanzania&amp;t=h&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
+            </iframe>
+          </div>
+
+          <div class="dest-details">
+            <div class="dest-info">
+              <p id="destDesc"></p>
+              <div class="dest-meta">
+                <div class="meta-pill">
+                  <small>Animals to See</small>
+                  <span id="destAnimals"></span>
+                </div>
+                <div class="meta-pill">
+                  <small>Best Time to Visit</small>
+                  <span id="destBestTime"></span>
+                </div>
+                <div class="meta-pill">
+                  <small>Public Entry</small>
+                  <span id="destEntry"></span>
+                </div>
+                <div class="meta-pill">
+                  <small>Family Rating</small>
+                  <span id="destFamily"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="dest-actions">
+              <a id="btnViewPhotos" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+                &#128247; Google Maps Photos &rarr;
+              </a>
+              <a id="btnOpenMaps" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                &#128205; Open in Google Maps
+              </a>
+              <a id="btnDirections" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                &#129517; Get Directions
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Real Photo Gallery ==================== -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Real Wildlife Photography</span>
+        <h2>Animal Photo Gallery</h2>
+        <p>Click any photograph to inspect it full-screen. All photographs are real wildlife &amp; fossil images from Wikimedia Commons and NOAA Photo Library.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-item">
+          <img src="images/african_elephant.jpg" alt="African bush elephant" loading="lazy" />
+          <span class="gallery-caption">African Bush Elephant &mdash; Largest Land Animal</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/blue_whale.jpg" alt="Blue whale" loading="lazy" />
+          <span class="gallery-caption">Blue Whale &mdash; NOAA Photo Library</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/gombe_chimps.jpg" alt="Chimpanzees in Gombe Stream National Park" loading="lazy" />
+          <span class="gallery-caption">Wild Chimpanzees &mdash; Gombe Stream National Park</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/dragonfly.jpg" alt="Yellow-winged darter dragonfly" loading="lazy" />
+          <span class="gallery-caption">Yellow-Winged Darter Dragonfly</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/lion_savannah.jpg" alt="Lion resting" loading="lazy" />
+          <span class="gallery-caption">African Lion &mdash; Savannah Carnivore</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/dolphin.jpg" alt="Bottlenose dolphin" loading="lazy" />
+          <span class="gallery-caption">Bottlenose Dolphin &mdash; Marine Mammal</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/tree_frog.jpg" alt="Red-eyed tree frog" loading="lazy" />
+          <span class="gallery-caption">Red-Eyed Tree Frog &mdash; Amphibian</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/butterfly.jpg" alt="Monarch butterfly" loading="lazy" />
+          <span class="gallery-caption">Monarch Butterfly &mdash; Insect</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/crab.jpg" alt="Shore crab" loading="lazy" />
+          <span class="gallery-caption">Shore Crab &mdash; Crustacean</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/snail.jpg" alt="Roman snail" loading="lazy" />
+          <span class="gallery-caption">Roman Snail &mdash; Mollusc</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/dickinsonia.jpg" alt="Dickinsonia costata fossil" loading="lazy" />
+          <span class="gallery-caption">Dickinsonia costata &mdash; Ediacaran Fossil</span>
+        </button>
+        <button class="gallery-item">
+          <img src="images/anomalocaris.jpg" alt="Anomalocaris canadensis fossil" loading="lazy" />
+          <span class="gallery-caption">Anomalocaris canadensis &mdash; Burgess Shale</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Interactive Kids Quiz ==================== -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <div class="section-header" style="margin-inline:auto; text-align:center;">
+        <span class="eyebrow">Test Your Knowledge</span>
+        <h2>Animal Explorer Quiz for Kids</h2>
+        <p>Five quick questions based on the facts above — can you earn the Junior Zoologist badge?</p>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-progress">
+          <span id="quizProgress">Question 1 of 5</span>
+          <span id="quizScore">Score: 0</span>
+        </div>
+        <h3 class="quiz-question" id="quizQuestion"></h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="btn btn-primary" id="quizNextBtn" style="display:none;">Next Question &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>WildWorld &mdash; Animal Kingdom Explorer</h4>
+          <p>An educational public website designed for kids, families, and curious visitors who want to learn about animals and visit real wildlife habitats, aquariums, zoos, and fossil sites around the globe.</p>
+        </div>
+        <div>
+          <h4>Explore Sections</h4>
+          <ul>
+            <li><a href="#quick-facts">Quick Facts</a></li>
+            <li><a href="#groups">Vertebrates &amp; Invertebrates</a></li>
+            <li><a href="#species-data">Species Data Table</a></li>
+            <li><a href="#fossils">Fossils &amp; Evolution</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sources &amp; Credits</h4>
+          <ul>
+            <li><a href="https://kids.kiddle.co/Animal" target="_blank" rel="noopener noreferrer">Kiddle Encyclopedia (CC BY-SA 3.0)</a></li>
+            <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons Photos</a></li>
+            <li><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps Embeds &amp; Photos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Text facts adapted from Kiddle Encyclopedia &mdash; &ldquo;Animal Facts for Kids&rdquo; (CC BY-SA 3.0).</span>
+        <span>Built for public education &amp; wildlife appreciation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
